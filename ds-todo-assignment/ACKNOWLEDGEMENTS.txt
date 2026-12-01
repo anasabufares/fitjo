@@ -1,0 +1,4 @@
+Resources used
+- Oracle Java SE documentation (Scanner, exceptions): https://docs.oracle.com/en/java/javase/
+- Goodrich, Tamassia & Goldwasser, Data Structures and Algorithms in Java, 6th ed., Wiley.
+- AI assistance: Claude (Anthropic) was used to help draft the source code. [Describe exactly how you used it and what you changed yourself.]

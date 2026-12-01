@@ -1,0 +1,34 @@
+=== INTERACTIVE MODE ===
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Task name: Module: Due date:   + Added: Read lecture notes  (module: DS, due: 05/12)
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Task name: Module: Due date:   + Added: Practice past paper  (module: DS, due: 08/12)
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice:   My's ToDo list (2 tasks):
+    1. Read lecture notes  (module: DS, due: 05/12)
+    2. Practice past paper  (module: DS, due: 08/12)
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice:   You have 2 task(s).
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Name to find:   Found at position 2
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Name to check:   No, it is not on the list.
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Position to remove:   ! Remove failed: Invalid position 7. Valid positions are 1 to 2.
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Position to remove:   - Removed #1: Read lecture notes
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice:   My's ToDo list (1 tasks):
+    1. Practice past paper  (module: DS, due: 08/12)
+
+1) Add  2) Count  3) Remove by position  4) Find by name  5) Check on list  6) Show  0) Exit
+Choice: Goodbye!

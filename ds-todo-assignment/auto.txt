@@ -1,0 +1,70 @@
+ToDo List (Doubly Linked List ADT) - automatic tests
+
+=== TEST 1: Add todos ===
+  [PASS] New list is empty
+  + Added: Read Chapter 4 Linked Lists  (module: Data Structures, due: 02/12)
+  + Added: Finish Java lab 6  (module: Programming, due: 03/12)
+  + Added: Revise for Maths quiz  (module: Discrete Maths, due: 04/12)
+  + Added: Write DS report draft  (module: Data Structures, due: 06/12)
+  + Added: Group meeting prep  (module: Software Eng, due: 07/12)
+  + Added: Submit DS project  (module: Data Structures, due: 09/12)
+  Student's ToDo list (6 tasks):
+    1. Read Chapter 4 Linked Lists  (module: Data Structures, due: 02/12)
+    2. Finish Java lab 6  (module: Programming, due: 03/12)
+    3. Revise for Maths quiz  (module: Discrete Maths, due: 04/12)
+    4. Write DS report draft  (module: Data Structures, due: 06/12)
+    5. Group meeting prep  (module: Software Eng, due: 07/12)
+    6. Submit DS project  (module: Data Structures, due: 09/12)
+  [PASS] List is not empty after adding
+  ! "finish java lab 6" is already on the list.
+  [PASS] Duplicate task is rejected
+  Forward : [Read Chapter 4 Linked Lists <-> Finish Java lab 6 <-> Revise for Maths quiz <-> Write DS report draft <-> Group meeting prep <-> Submit DS project]
+  Backward: [Submit DS project <-> Group meeting prep <-> Write DS report draft <-> Revise for Maths quiz <-> Finish Java lab 6 <-> Read Chapter 4 Linked Lists]
+
+=== TEST 2: Count todos ===
+  Count = 6
+  [PASS] Count is 6
+
+=== TEST 3: Find a todo by its name ===
+  "Write DS report draft" found at position 4
+  [PASS] Found at position 4
+  "SUBMIT ds PROJECT" (any case) found at position 6
+  [PASS] Case-insensitive find returns 6
+  "Go to the gym" -> -1
+  [PASS] Missing task returns -1
+
+=== TEST 4: Check if a todo is on the list ===
+  Is "Revise for Maths quiz" on the list? true
+  Is "Buy groceries" on the list? false
+  [PASS] Existing task -> true
+  [PASS] Absent task -> false
+
+=== TEST 5: Remove a todo by its position ===
+  - Removed #3: Revise for Maths quiz
+  [PASS] Removed task 3 is 'Revise for Maths quiz'
+  - Removed #1: Read Chapter 4 Linked Lists
+  [PASS] Removed head task
+  - Removed #4: Submit DS project
+  [PASS] Removed tail task
+  Student's ToDo list (3 tasks):
+    1. Finish Java lab 6  (module: Programming, due: 03/12)
+    2. Write DS report draft  (module: Data Structures, due: 06/12)
+    3. Group meeting prep  (module: Software Eng, due: 07/12)
+  [PASS] Count is now 3
+  [PASS] Removed task no longer on list
+  Forward : [Finish Java lab 6 <-> Write DS report draft <-> Group meeting prep]
+  Backward: [Group meeting prep <-> Write DS report draft <-> Finish Java lab 6]
+
+=== TEST 6: Exception handling ===
+  ! Remove failed: Invalid position 0. Valid positions are 1 to 3.
+  [PASS] Remove position 0 is rejected
+  ! Remove failed: Invalid position 99. Valid positions are 1 to 3.
+  [PASS] Remove position 99 is rejected
+  ! Find failed: Task name cannot be empty.
+  [PASS] Find with empty name returns -1
+  ! Remove failed: Cannot remove: the list is empty.
+  [PASS] Remove from empty list is rejected
+  [PASS] Empty list count is 0
+
+=== SUMMARY ===
+  Passed: 19   Failed: 0
